@@ -23,16 +23,16 @@ Makoto Games tiene un servidor propio, alojado en Firebase (de Google). Guarda:
 
 | Qué | Quién lo ve |
 | --- | --- |
-| Tu nombre en Makoto, el nombre y el correo de tu cuenta de Google, tu foto, la versión de la app que usas, cuándo te conectaste por primera y última vez y si tienes acceso al Servidor | Tú y el responsable de Makoto Games |
-| Tu nombre en Makoto, tu foto, si estás conectado, cuándo fue la última vez y a qué estás jugando | Los que pueden entrar en la sala «Servidor» |
-| Tu perfil: horas jugadas, juegos con tus horas y logros en cada uno, y tus últimos logros | Los que pueden entrar en la sala «Servidor» |
+| Tu nombre en Makoto, el nombre y el correo de tu cuenta de Google, tu foto, la versión de la app que usas, cuándo te conectaste por primera y última vez y si tienes acceso a Amigos | Tú y el responsable de Makoto Games |
+| Tu nombre en Makoto, tu foto, si estás conectado, cuándo fue la última vez y a qué estás jugando | Los que pueden entrar en Amigos |
+| Tu perfil: horas jugadas, juegos con tus horas y logros en cada uno, y tus últimos logros | Los que pueden entrar en Amigos |
 | Lo que escribes en «¿Hay un problema?», con tu nombre, tu correo, la versión de la app y la de Windows | Tú y el responsable de Makoto Games |
 
 Tu correo **no** se enseña a los demás usuarios. Los juegos que ocultas en Makoto no se envían nunca al perfil.
 
 ## Tú decides qué enseñas
 
-En **Ajustes → General → «Tu perfil en el Servidor»** puedes:
+En **Ajustes → General → «Lo que ven tus amigos»** puedes:
 
 - apagar **«Enseñar mi perfil»**: tus horas, juegos y logros se borran del servidor y los demás solo ven tu nombre, tu foto y si estás conectado;
 - apagar **«Enseñar a qué estoy jugando»**.
