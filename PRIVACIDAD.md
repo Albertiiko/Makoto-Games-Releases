@@ -1,36 +1,53 @@
 # Política de privacidad de Makoto Games
 
-*Última actualización: 9 de noviembre de 2026*
+*Última actualización: 22 de diciembre de 2026*
 
-Makoto Games es una biblioteca de juegos para Windows. Esta página explica qué datos usa y qué hace con ellos.
+Makoto Games es una biblioteca de juegos para Windows. Esta página explica qué datos usa, dónde se guardan y quién los ve.
 
-## Sin servidores
+## Tu cuenta de Google
 
-Makoto Games **no tiene servidores propios**. No recoge, no guarda y no envía tus datos a ningún sitio de Makoto Games. Todo lo que la app sabe de ti (tus juegos, tus horas, tus logros, tu perfil y tus copias de seguridad) se queda **en tu PC** y, si lo activas, **en tu propio Google Drive**.
+Para usar Makoto Games hay que entrar con una cuenta de Google. El inicio de sesión se hace en la página oficial de Google: Makoto Games **nunca ve tu contraseña**. La sesión se guarda **cifrada en tu PC** (con el cifrado de Windows).
 
-## Si conectas tu cuenta de Google
+Makoto Games pide estos permisos:
 
-Conectar Google es opcional y sirve para guardar tus copias de seguridad en tu Google Drive. El inicio de sesión se hace en la página oficial de Google: Makoto Games **nunca ve tu contraseña**.
+- **Tu nombre, tu correo y tu foto de perfil**: para saber qué cuenta eres.
+- **Google Drive, solo los archivos que crea la app** (`drive.file`): Makoto Games crea una carpeta llamada «Makoto Games - Copias» y solo puede ver, subir, bajar y borrar las copias de esa carpeta. **No puede ver ni tocar ningún otro archivo de tu Drive.** Este permiso es opcional: sin él puedes usar la app, pero no se guardan copias en la nube.
 
-Makoto Games pide solo estos permisos:
+## Lo que se queda en tu PC y en tu Drive
 
-- **Tu nombre, tu correo y tu foto de perfil**: para enseñarte con qué cuenta estás conectado.
-- **Google Drive, solo los archivos que crea la app** (`drive.file`): Makoto Games crea una carpeta llamada «Makoto Games - Copias» y solo puede ver, subir, bajar y borrar las copias de esa carpeta. **No puede ver ni tocar ningún otro archivo de tu Drive.**
+Tu biblioteca, tus partidas y tus ajustes se quedan en tu PC. Si das el permiso de Drive, tu copia de seguridad (horas jugadas, favoritos, partidas guardadas, logros, trofeos, tu nombre y tu foto) se sube a **tu** Google Drive, y así tus otros PCs con Makoto Games se ponen al día. Nadie más la ve.
 
-Lo que se sube a tu Drive es tu copia de seguridad: horas jugadas, favoritos, partidas guardadas y trofeos de los emuladores, tu nombre y tu foto de perfil. Esas copias son tuyas, están en tu cuenta y puedes borrarlas cuando quieras desde la app o desde Google Drive.
+## Lo que se guarda en el servidor de Makoto Games
 
-La sesión de Google se guarda **cifrada en tu PC** (con el cifrado de Windows) y solo la usa la app para subir y bajar tus copias.
+Makoto Games tiene un servidor propio, alojado en Firebase (de Google). Guarda:
 
-## No se comparte nada
+| Qué | Quién lo ve |
+| --- | --- |
+| Tu nombre en Makoto, el nombre y el correo de tu cuenta de Google, tu foto, la versión de la app que usas, cuándo te conectaste por primera y última vez y si tienes acceso al Servidor | Tú y el responsable de Makoto Games |
+| Tu nombre en Makoto, tu foto, si estás conectado, cuándo fue la última vez y a qué estás jugando | Los que pueden entrar en la sala «Servidor» |
+| Tu perfil: horas jugadas, juegos con tus horas y logros en cada uno, y tus últimos logros | Los que pueden entrar en la sala «Servidor» |
+| Lo que escribes en «¿Hay un problema?», con tu nombre, tu correo, la versión de la app y la de Windows | Tú y el responsable de Makoto Games |
 
-Makoto Games no vende, no comparte y no usa tus datos para publicidad ni para nada que no sea lo de arriba. El uso de la información recibida de las API de Google cumple la [Política de datos de usuario de los servicios de API de Google](https://developers.google.com/terms/api-services-user-data-policy), incluidos los requisitos de uso limitado.
+Tu correo **no** se enseña a los demás usuarios. Los juegos que ocultas en Makoto no se envían nunca al perfil.
+
+## Tú decides qué enseñas
+
+En **Ajustes → General → «Tu perfil en el Servidor»** puedes:
+
+- apagar **«Enseñar mi perfil»**: tus horas, juegos y logros se borran del servidor y los demás solo ven tu nombre, tu foto y si estás conectado;
+- apagar **«Enseñar a qué estoy jugando»**.
+
+## Para qué se usan
+
+Solo para lo que se explica aquí. Makoto Games no vende tus datos ni los usa para publicidad. El uso de la información recibida de las API de Google cumple la [Política de datos de usuario de los servicios de API de Google](https://developers.google.com/terms/api-services-user-data-policy), incluidos los requisitos de uso limitado.
 
 ## Desconectar y borrar
 
 - En la app: **Copia de seguridad → Google Drive → desconectar**. La sesión se borra de tu PC y se le pide a Google que retire el permiso.
 - En tu cuenta de Google: [myaccount.google.com/permissions](https://myaccount.google.com/permissions) → Makoto Games → quitar acceso.
-- Tus copias en Drive siguen siendo tuyas: bórralas desde Google Drive si ya no las quieres.
+- Tus copias en Drive son tuyas: bórralas desde la app o desde Google Drive.
+- Desconectar no borra lo que ya está en el servidor. Para borrarlo todo, pídelo en la app (**«¿Hay un problema?»**) o en el contacto de abajo.
 
 ## Contacto
 
-Para cualquier duda, abre un aviso en este repositorio: [github.com/Albertiiko/Makoto-Games-Releases](https://github.com/Albertiiko/Makoto-Games-Releases).
+Para cualquier duda, abre un aviso en este repositorio: [github.com/Albertiiko/Makoto-Games-Releases](https://github.com/Albertiiko/Makoto-Games-Releases). Es público: no escribas ahí datos personales.
