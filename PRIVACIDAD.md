@@ -1,6 +1,6 @@
 # Política de privacidad de Makoto Games
 
-*Última actualización: 22 de diciembre de 2026*
+*Última actualización: 26 de diciembre de 2026*
 
 Makoto Games es una biblioteca de juegos para Windows. Esta página explica qué datos usa, dónde se guardan y quién los ve.
 
@@ -25,7 +25,7 @@ Makoto Games tiene un servidor propio, alojado en Firebase (de Google). Guarda:
 | --- | --- |
 | Tu nombre en Makoto, el nombre y el correo de tu cuenta de Google, tu foto, la versión de la app que usas, cuándo te conectaste por primera y última vez y si tienes acceso a Amigos | Tú y el responsable de Makoto Games |
 | Tu nombre en Makoto, tu foto, si estás conectado, cuándo fue la última vez y a qué estás jugando | Los que pueden entrar en Amigos |
-| Tu perfil: horas jugadas, juegos con tus horas y logros en cada uno, y tus últimos logros | Los que pueden entrar en Amigos |
+| Tu perfil: horas jugadas (en total y en las dos últimas semanas), tus juegos con tus horas y todos los logros de cada uno, con el día en que los conseguiste | Los que pueden entrar en Amigos |
 | Lo que escribes en «¿Hay un problema?», con tu nombre, tu correo, la versión de la app y la de Windows | Tú y el responsable de Makoto Games |
 
 Tu correo **no** se enseña a los demás usuarios. Los juegos que ocultas en Makoto no se envían nunca al perfil.
