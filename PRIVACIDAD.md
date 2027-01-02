@@ -1,6 +1,6 @@
 # Política de privacidad de Makoto Games
 
-*Última actualización: 26 de diciembre de 2026*
+*Última actualización: 2 de enero de 2027*
 
 Makoto Games es una biblioteca de juegos para Windows. Esta página explica qué datos usa, dónde se guardan y quién los ve.
 
@@ -11,11 +11,11 @@ Para usar Makoto Games hay que entrar con una cuenta de Google. El inicio de ses
 Makoto Games pide estos permisos:
 
 - **Tu nombre, tu correo y tu foto de perfil**: para saber qué cuenta eres.
-- **Google Drive, solo los archivos que crea la app** (`drive.file`): Makoto Games crea una carpeta llamada «Makoto Games - Copias» y solo puede ver, subir, bajar y borrar las copias de esa carpeta. **No puede ver ni tocar ningún otro archivo de tu Drive.** Este permiso es opcional: sin él puedes usar la app, pero no se guardan copias en la nube.
+- **Google Drive, solo los archivos que crea la app** (`drive.file`): Makoto Games crea dos carpetas, «Makoto Games - Copias» y «Makoto Games - Firmware», y solo puede ver, subir, bajar y borrar lo que ha puesto en ellas. **No puede ver ni tocar ningún otro archivo de tu Drive.** Este permiso es opcional: sin él puedes usar la app, pero no se guardan copias en la nube.
 
 ## Lo que se queda en tu PC y en tu Drive
 
-Tu biblioteca, tus partidas y tus ajustes se quedan en tu PC. Si das el permiso de Drive, tu copia de seguridad (horas jugadas, favoritos, partidas guardadas, logros, trofeos, tu nombre y tu foto) se sube a **tu** Google Drive, y así tus otros PCs con Makoto Games se ponen al día. Nadie más la ve.
+Tu biblioteca, tus partidas y tus ajustes se quedan en tu PC. Si das el permiso de Drive, tu copia de seguridad (horas jugadas, favoritos, partidas guardadas, logros, trofeos, tu nombre, tu foto y los ajustes de tus emuladores con las claves que hayas puesto en ellos) se sube a **tu** Google Drive, y así tus otros PCs con Makoto Games se ponen al día. El firmware que hayas puesto en los emuladores de Switch y PS3 también se guarda en **tu** Google Drive, aparte y una sola vez; se puede apagar en la ventana «Copia de seguridad». Nadie más lo ve.
 
 ## Lo que se guarda en el servidor de Makoto Games
 
